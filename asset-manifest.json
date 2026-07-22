@@ -1,0 +1,1388 @@
+{
+  "name": "12 MiniBattles",
+  "slug": "12-minibattles",
+  "entryUrl": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/index.html",
+  "capturedAt": "2026-07-22T10:14:03.447Z",
+  "navigationError": null,
+  "assets": [
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/index.html",
+      "file": "index.html",
+      "bytes": 2871,
+      "status": 200,
+      "type": "document",
+      "contentType": "text/html"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5.js?GKZYB=1865364663",
+      "file": "html5game/12%20MINIBATTLES%20HTML5.js",
+      "bytes": 2173516,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/uph_loadingBars.js",
+      "file": "html5game/uph_loadingBars.js",
+      "bytes": 5255,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/tph_hidebar.js",
+      "file": "html5game/tph_hidebar.js",
+      "bytes": 329,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_palo.ogg",
+      "file": "html5game/snd_palo.ogg",
+      "bytes": 6465,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_golpepelota.ogg",
+      "file": "html5game/snd_golpepelota.ogg",
+      "bytes": 14506,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_camina.ogg",
+      "file": "html5game/snd_camina.ogg",
+      "bytes": 5531,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_festejogol.ogg",
+      "file": "html5game/snd_festejogol.ogg",
+      "bytes": 30144,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_disparo.ogg",
+      "file": "html5game/snd_disparo.ogg",
+      "bytes": 4859,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_bordespelota.ogg",
+      "file": "html5game/snd_bordespelota.ogg",
+      "bytes": 7012,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_heliceavionj11.ogg",
+      "file": "html5game/snd_heliceavionj11.ogg",
+      "bytes": 3964,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_nodispararj10.ogg",
+      "file": "html5game/snd_nodispararj10.ogg",
+      "bytes": 5338,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_enblancoj10.ogg",
+      "file": "html5game/snd_enblancoj10.ogg",
+      "bytes": 9863,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_disparoj11.ogg",
+      "file": "html5game/snd_disparoj11.ogg",
+      "bytes": 4524,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_agarrardisparosj11.ogg",
+      "file": "html5game/snd_agarrardisparosj11.ogg",
+      "bytes": 4198,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_caepelota.ogg",
+      "file": "html5game/snd_caepelota.ogg",
+      "bytes": 4980,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_verdedisparar.ogg",
+      "file": "html5game/snd_verdedisparar.ogg",
+      "bytes": 5259,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_estrelladoj11.ogg",
+      "file": "html5game/snd_estrelladoj11.ogg",
+      "bytes": 15973,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_reiniciaj11.ogg",
+      "file": "html5game/snd_reiniciaj11.ogg",
+      "bytes": 7423,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_aguaj2j12.ogg",
+      "file": "html5game/snd_aguaj2j12.ogg",
+      "bytes": 5162,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_truenoj12.ogg",
+      "file": "html5game/snd_truenoj12.ogg",
+      "bytes": 23073,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_lluvia.ogg",
+      "file": "html5game/snd_lluvia.ogg",
+      "bytes": 42063,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_enelblancoj2.ogg",
+      "file": "html5game/snd_enelblancoj2.ogg",
+      "bytes": 9863,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_hachapared.ogg",
+      "file": "html5game/snd_hachapared.ogg",
+      "bytes": 4719,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_hachasedestruye.ogg",
+      "file": "html5game/snd_hachasedestruye.ogg",
+      "bytes": 4993,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_saltoj2.ogg",
+      "file": "html5game/snd_saltoj2.ogg",
+      "bytes": 5048,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_lanzarj2.ogg",
+      "file": "html5game/snd_lanzarj2.ogg",
+      "bytes": 5592,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_recarga1j2.ogg",
+      "file": "html5game/snd_recarga1j2.ogg",
+      "bytes": 4810,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_obst2.ogg",
+      "file": "html5game/snd_obst2.ogg",
+      "bytes": 4430,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_aguaj1j12.ogg",
+      "file": "html5game/snd_aguaj1j12.ogg",
+      "bytes": 4967,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_saltarj3.ogg",
+      "file": "html5game/snd_saltarj3.ogg",
+      "bytes": 5674,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_obst1.ogg",
+      "file": "html5game/snd_obst1.ogg",
+      "bytes": 3888,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_tocoj3.ogg",
+      "file": "html5game/snd_tocoj3.ogg",
+      "bytes": 4547,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_comerj4.ogg",
+      "file": "html5game/snd_comerj4.ogg",
+      "bytes": 4198,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_tictacj5.ogg",
+      "file": "html5game/snd_tictacj5.ogg",
+      "bytes": 5297,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_bajoj5.ogg",
+      "file": "html5game/snd_bajoj5.ogg",
+      "bytes": 8365,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_grrrj4.ogg",
+      "file": "html5game/snd_grrrj4.ogg",
+      "bytes": 20876,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_disparoj6.ogg",
+      "file": "html5game/snd_disparoj6.ogg",
+      "bytes": 4818,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_balacactus.ogg",
+      "file": "html5game/snd_balacactus.ogg",
+      "bytes": 4881,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_recarga2j2.ogg",
+      "file": "html5game/snd_recarga2j2.ogg",
+      "bytes": 5508,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_balaroca.ogg",
+      "file": "html5game/snd_balaroca.ogg",
+      "bytes": 4732,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_salioj4.ogg",
+      "file": "html5game/snd_salioj4.ogg",
+      "bytes": 9864,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_balabarril.ogg",
+      "file": "html5game/snd_balabarril.ogg",
+      "bytes": 6566,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_disparoj7.ogg",
+      "file": "html5game/snd_disparoj7.ogg",
+      "bytes": 15751,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_impactoenblancoj6.ogg",
+      "file": "html5game/snd_impactoenblancoj6.ogg",
+      "bytes": 5476,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_armado1j6.ogg",
+      "file": "html5game/snd_armado1j6.ogg",
+      "bytes": 4460,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_armado2j6.ogg",
+      "file": "html5game/snd_armado2j6.ogg",
+      "bytes": 4198,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_balaexplotaj6.ogg",
+      "file": "html5game/snd_balaexplotaj6.ogg",
+      "bytes": 9108,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_paso1disp.ogg",
+      "file": "html5game/snd_paso1disp.ogg",
+      "bytes": 4396,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_paso2disp.ogg",
+      "file": "html5game/snd_paso2disp.ogg",
+      "bytes": 4435,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_paramotor.ogg",
+      "file": "html5game/snd_paramotor.ogg",
+      "bytes": 4122,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_paso2j2disp.ogg",
+      "file": "html5game/snd_paso2j2disp.ogg",
+      "bytes": 4409,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_paso1j2disp.ogg",
+      "file": "html5game/snd_paso1j2disp.ogg",
+      "bytes": 4178,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_balaseco.ogg",
+      "file": "html5game/snd_balaseco.ogg",
+      "bytes": 4725,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_impactoblancoj7.ogg",
+      "file": "html5game/snd_impactoblancoj7.ogg",
+      "bytes": 18815,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_dispararj7.ogg",
+      "file": "html5game/snd_dispararj7.ogg",
+      "bytes": 7299,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_laser_simplej8.ogg",
+      "file": "html5game/snd_laser_simplej8.ogg",
+      "bytes": 7326,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_super_laserj8.ogg",
+      "file": "html5game/snd_super_laserj8.ogg",
+      "bytes": 13055,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_muertej8.ogg",
+      "file": "html5game/snd_muertej8.ogg",
+      "bytes": 4967,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_impactonavesj8.ogg",
+      "file": "html5game/snd_impactonavesj8.ogg",
+      "bytes": 4141,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_enelblancoj8.ogg",
+      "file": "html5game/snd_enelblancoj8.ogg",
+      "bytes": 9550,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_vuela1j8.ogg",
+      "file": "html5game/snd_vuela1j8.ogg",
+      "bytes": 7943,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_click.ogg",
+      "file": "html5game/snd_click.ogg",
+      "bytes": 6516,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_iniciopb.ogg",
+      "file": "html5game/snd_iniciopb.ogg",
+      "bytes": 7423,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_cualquiera.ogg",
+      "file": "html5game/snd_cualquiera.ogg",
+      "bytes": 4678,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_select.ogg",
+      "file": "html5game/snd_select.ogg",
+      "bytes": 4519,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/sndglobopum.ogg",
+      "file": "html5game/sndglobopum.ogg",
+      "bytes": 6420,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_win.ogg",
+      "file": "html5game/snd_win.ogg",
+      "bytes": 15839,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_pop.ogg",
+      "file": "html5game/snd_pop.ogg",
+      "bytes": 5553,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_gotita.ogg",
+      "file": "html5game/snd_gotita.ogg",
+      "bytes": 5788,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_doctor.ogg",
+      "file": "html5game/snd_doctor.ogg",
+      "bytes": 16608,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_bien.ogg",
+      "file": "html5game/snd_bien.ogg",
+      "bytes": 7319,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_estirar.ogg",
+      "file": "html5game/snd_estirar.ogg",
+      "bytes": 9456,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_flecha.ogg",
+      "file": "html5game/snd_flecha.ogg",
+      "bytes": 5653,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_flecha2.ogg",
+      "file": "html5game/snd_flecha2.ogg",
+      "bytes": 4939,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_flechaarmadura.ogg",
+      "file": "html5game/snd_flechaarmadura.ogg",
+      "bytes": 6011,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_flechaclavada2.ogg",
+      "file": "html5game/snd_flechaclavada2.ogg",
+      "bytes": 6764,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_flechaclavada.ogg",
+      "file": "html5game/snd_flechaclavada.ogg",
+      "bytes": 6530,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_herido.ogg",
+      "file": "html5game/snd_herido.ogg",
+      "bytes": 9669,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_head_shot.ogg",
+      "file": "html5game/snd_head_shot.ogg",
+      "bytes": 28401,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_herido2.ogg",
+      "file": "html5game/snd_herido2.ogg",
+      "bytes": 6828,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_herido3.ogg",
+      "file": "html5game/snd_herido3.ogg",
+      "bytes": 8349,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_mal.ogg",
+      "file": "html5game/snd_mal.ogg",
+      "bytes": 10963,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_mepusearmadura.ogg",
+      "file": "html5game/snd_mepusearmadura.ogg",
+      "bytes": 6433,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_metal1.ogg",
+      "file": "html5game/snd_metal1.ogg",
+      "bytes": 18383,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_metal2.ogg",
+      "file": "html5game/snd_metal2.ogg",
+      "bytes": 18390,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_motorauto1.ogg",
+      "file": "html5game/snd_motorauto1.ogg",
+      "bytes": 24788,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_motorauto2.ogg",
+      "file": "html5game/snd_motorauto2.ogg",
+      "bytes": 18835,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_motorauto1_2.ogg",
+      "file": "html5game/snd_motorauto1_2.ogg",
+      "bytes": 24788,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_motorauto2_2.ogg",
+      "file": "html5game/snd_motorauto2_2.ogg",
+      "bytes": 18835,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_nonooo.ogg",
+      "file": "html5game/snd_nonooo.ogg",
+      "bytes": 27563,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_noo.ogg",
+      "file": "html5game/snd_noo.ogg",
+      "bytes": 17090,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_pac1.ogg",
+      "file": "html5game/snd_pac1.ogg",
+      "bytes": 4409,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_rescate1.ogg",
+      "file": "html5game/snd_rescate1.ogg",
+      "bytes": 8474,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_pac2.ogg",
+      "file": "html5game/snd_pac2.ogg",
+      "bytes": 4178,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_rescate2.ogg",
+      "file": "html5game/snd_rescate2.ogg",
+      "bytes": 8250,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_yeah.ogg",
+      "file": "html5game/snd_yeah.ogg",
+      "bytes": 14734,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_vida.ogg",
+      "file": "html5game/snd_vida.ogg",
+      "bytes": 16233,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_mas_nivel.ogg",
+      "file": "html5game/snd_mas_nivel.ogg",
+      "bytes": 13355,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_zombie.ogg",
+      "file": "html5game/snd_zombie.ogg",
+      "bytes": 10657,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_click_new.ogg",
+      "file": "html5game/snd_click_new.ogg",
+      "bytes": 6516,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_golf42_lanzar.ogg",
+      "file": "html5game/snd_golf42_lanzar.ogg",
+      "bytes": 6116,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_golf42_adentro.ogg",
+      "file": "html5game/snd_golf42_adentro.ogg",
+      "bytes": 13454,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_golpebola42.ogg",
+      "file": "html5game/snd_golpebola42.ogg",
+      "bytes": 5914,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_terr42.ogg",
+      "file": "html5game/snd_terr42.ogg",
+      "bytes": 20709,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_pajaro42.ogg",
+      "file": "html5game/snd_pajaro42.ogg",
+      "bytes": 7261,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_apagar.ogg",
+      "file": "html5game/snd_apagar.ogg",
+      "bytes": 17560,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_cargacorto.ogg",
+      "file": "html5game/snd_cargacorto.ogg",
+      "bytes": 7376,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_cargalargo.ogg",
+      "file": "html5game/snd_cargalargo.ogg",
+      "bytes": 11238,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_disparo_pistola.ogg",
+      "file": "html5game/snd_disparo_pistola.ogg",
+      "bytes": 12353,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_eat.ogg",
+      "file": "html5game/snd_eat.ogg",
+      "bytes": 7289,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_enelagua.ogg",
+      "file": "html5game/snd_enelagua.ogg",
+      "bytes": 29440,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_enelagua2.ogg",
+      "file": "html5game/snd_enelagua2.ogg",
+      "bytes": 29440,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_estirar_new.ogg",
+      "file": "html5game/snd_estirar_new.ogg",
+      "bytes": 9456,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_oh.ogg",
+      "file": "html5game/snd_oh.ogg",
+      "bytes": 14212,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_oh3.ogg",
+      "file": "html5game/snd_oh3.ogg",
+      "bytes": 10356,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_oh2.ogg",
+      "file": "html5game/snd_oh2.ogg",
+      "bytes": 15855,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_punch.ogg",
+      "file": "html5game/snd_punch.ogg",
+      "bytes": 4898,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_punch2.ogg",
+      "file": "html5game/snd_punch2.ogg",
+      "bytes": 5045,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_raqueta1.ogg",
+      "file": "html5game/snd_raqueta1.ogg",
+      "bytes": 6492,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_punch3.ogg",
+      "file": "html5game/snd_punch3.ogg",
+      "bytes": 5071,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_raqueta2.ogg",
+      "file": "html5game/snd_raqueta2.ogg",
+      "bytes": 6537,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_roto.ogg",
+      "file": "html5game/snd_roto.ogg",
+      "bytes": 7289,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_score.ogg",
+      "file": "html5game/snd_score.ogg",
+      "bytes": 8474,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_splash.ogg",
+      "file": "html5game/snd_splash.ogg",
+      "bytes": 6682,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_touch.ogg",
+      "file": "html5game/snd_touch.ogg",
+      "bytes": 6513,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_zumbido.ogg",
+      "file": "html5game/snd_zumbido.ogg",
+      "bytes": 26702,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_atacar.ogg",
+      "file": "html5game/snd_atacar.ogg",
+      "bytes": 7989,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_chirlo.ogg",
+      "file": "html5game/snd_chirlo.ogg",
+      "bytes": 7981,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_dedo1.ogg",
+      "file": "html5game/snd_dedo1.ogg",
+      "bytes": 5592,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_dedo2.ogg",
+      "file": "html5game/snd_dedo2.ogg",
+      "bytes": 5958,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_esconder.ogg",
+      "file": "html5game/snd_esconder.ogg",
+      "bytes": 6698,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_golpeado1.ogg",
+      "file": "html5game/snd_golpeado1.ogg",
+      "bytes": 16316,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_golpeado2.ogg",
+      "file": "html5game/snd_golpeado2.ogg",
+      "bytes": 13909,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_golpemesa.ogg",
+      "file": "html5game/snd_golpemesa.ogg",
+      "bytes": 16127,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_prision.ogg",
+      "file": "html5game/snd_prision.ogg",
+      "bytes": 8277,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_0.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_0.png",
+      "bytes": 215,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_1.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_1.png",
+      "bytes": 151,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_punch39_1.ogg",
+      "file": "html5game/snd_punch39_1.ogg",
+      "bytes": 4583,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_2.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_2.png",
+      "bytes": 165,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_rompe39.ogg",
+      "file": "html5game/snd_rompe39.ogg",
+      "bytes": 9743,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_escondido.ogg",
+      "file": "html5game/snd_escondido.ogg",
+      "bytes": 6698,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/snd_punch39_2.ogg",
+      "file": "html5game/snd_punch39_2.ogg",
+      "bytes": 4982,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/ogg"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_3.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_3.png",
+      "bytes": 257767,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_4.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_4.png",
+      "bytes": 587570,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_5.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_5.png",
+      "bytes": 306251,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_6.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_6.png",
+      "bytes": 344732,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_7.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_7.png",
+      "bytes": 364363,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_8.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_8.png",
+      "bytes": 267543,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_9.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_9.png",
+      "bytes": 204203,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_10.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_10.png",
+      "bytes": 254782,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_11.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_11.png",
+      "bytes": 215418,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_12.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_12.png",
+      "bytes": 432588,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_13.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_13.png",
+      "bytes": 317370,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_14.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_14.png",
+      "bytes": 394665,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF2.png",
+      "file": "html5game/particles/IDR_GIF2.png",
+      "bytes": 2939,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF3.png",
+      "file": "html5game/particles/IDR_GIF3.png",
+      "bytes": 3414,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF5.png",
+      "file": "html5game/particles/IDR_GIF5.png",
+      "bytes": 3120,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF6.png",
+      "file": "html5game/particles/IDR_GIF6.png",
+      "bytes": 4157,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF4.png",
+      "file": "html5game/particles/IDR_GIF4.png",
+      "bytes": 3015,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF8.png",
+      "file": "html5game/particles/IDR_GIF8.png",
+      "bytes": 5278,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF7.png",
+      "file": "html5game/particles/IDR_GIF7.png",
+      "bytes": 4420,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF9.png",
+      "file": "html5game/particles/IDR_GIF9.png",
+      "bytes": 3984,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF10.png",
+      "file": "html5game/particles/IDR_GIF10.png",
+      "bytes": 4907,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF11.png",
+      "file": "html5game/particles/IDR_GIF11.png",
+      "bytes": 4760,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF14.png",
+      "file": "html5game/particles/IDR_GIF14.png",
+      "bytes": 5036,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF13.png",
+      "file": "html5game/particles/IDR_GIF13.png",
+      "bytes": 4814,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF12.png",
+      "file": "html5game/particles/IDR_GIF12.png",
+      "bytes": 5589,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/particles/IDR_GIF15.png",
+      "file": "html5game/particles/IDR_GIF15.png",
+      "bytes": 4517,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_16.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_16.png",
+      "bytes": 162543,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://files.twoplayergames.org/files/games/o1/12_MiniBattles/html5game/12%20MINIBATTLES%20HTML5_texture_15.png",
+      "file": "html5game/12%20MINIBATTLES%20HTML5_texture_15.png",
+      "bytes": 589768,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/png"
+    }
+  ],
+  "verification": {
+    "checkedAt": "2026-07-22T10:46:10.477Z",
+    "navigationError": null,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "pageErrors": [],
+    "failedAssets": [],
+    "remoteRequests": [],
+    "status": "done"
+  }
+}
